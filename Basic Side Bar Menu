@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sidebar Menu</title>
+  <!-- <link rel="stylesheet" href="styles.css"> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+  <style>
+    body {
+      margin: 0; 
+      font-family: Arial, sans-serif;
+      background-color: black 
+    }
+
+    .sidebar {
+      width: 220px;
+      height: min (100vh, 100%)and max (200vh, 100%);
+      background-color: #1e1e2f;
+      padding: 15px 0;
+      color: white;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      padding: 12px 20px;
+      cursor: pointer;
+      color: #d1d1d1;
+    }
+
+    .menu-item:hover {
+      background-color: #626268;
+    }
+
+    .menu-item i {
+      margin-right: 15px;
+      min-width: 20px;
+      text-align: center;
+    }
+
+    .menu-section {
+      margin: 10px;
+      border-radius: 10px;
+      padding:10px;
+      background-color: rgb(98, 46, 114);
+     }
+
+    .highlight {
+      background-color: #d6b3e3;
+      color: #000;
+      font-weight: bold;
+      padding: 12px 20px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .highlight{
+      margin: 10px;
+      border-radius: 10px;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="sidebar">
+  <div class="highlight"><i class="fas fa-chalkboard"></i> Action Board (4942)</div> 
+
+  <div class="menu-section">
+    <div class="menu-item"><i class="fa-solid fa-file"></i> Requests</div>
+    <div class="menu-item"><i class="fas fa-tag"></i> E-Source</div>
+    <div class="menu-item"><i class="fas fa-shopping-cart"></i> Orders</div>
+    <div class="menu-item"><i class="fas fa-box"></i> GRN</div>
+    <div class="menu-item"><i class="fas fa-file-invoice"></i> Bills</div>
+    <div class="menu-item"><i class="fas fa-credit-card"></i> Payments</div>
+  </div>
+  
+
+  <div class="menu-section">
+    <div class="menu-item"><i class="fas fa-boxes"></i> Product & Catalogues</div>
+    <div class="menu-item"><i class="fas fa-briefcase"></i> Workspace</div>
+    <div class="menu-item"><i class="fas fa-store"></i> Vendors</div>
+  </div>
+  
+
+  <div class="menu-section">
+    <div class="menu-item"><i class="fas fa-cog"></i> Settings</div>
+    <div class="menu-item"><i class="fas fa-chart-bar"></i> Reports</div>
+    <div class="menu-item"><i class="fas fa-wallet"></i> Budgets</div>
+    <div class="menu-item"><i class="fas fa-tachometer-alt"></i> Dashboard</div>
+  </div>
+</div>
+
+</body>
+</html>
